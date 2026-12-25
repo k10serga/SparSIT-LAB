@@ -1,0 +1,35 @@
+name: Помилка
+description: Програма працює не так, як очікувалося
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Це публічна сторінка. Не додавайте паролів, адрес і файлів закритих проєктів.
+  - type: input
+    id: version
+    attributes:
+      label: Версія SparSIT LAB
+      placeholder: 1.4.0
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Прилад, підключення і Windows
+      placeholder: Siglent SHA850A, LAN, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Що ви робили
+      description: Кроки по порядку, щоб помилку можна було повторити
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Що сталося і чого ви очікували
+      description: Додайте текст помилки або знімок екрана
+    validations:
+      required: true
